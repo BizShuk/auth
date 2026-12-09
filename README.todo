@@ -4,6 +4,4 @@
 
 ## Architecture
 
-- [ ] [P1] [chore] 新增 provider 時，`README.md` 的提供者表、`provider.ROUTES`、`docs/terminology.md` 的認證流程節必須同步更新。目前無機制保證三者一致，考慮加一個測試：走訪 `provider.IDs()` 並斷言每個 ID 在文件表中都有一列。
-
 ## Archive
