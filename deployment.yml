@@ -1,0 +1,5 @@
+# deployment.yml — auth
+#
+# 格式: platform/inf 的 skills/inf-spec/references/deployment.md.
+# 本 repo 不被 inf 部署 (library / CLI / 文件 / 研究 / 範本); 需要部署時改寫條目。
+services: []
