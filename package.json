@@ -9,6 +9,7 @@
     "build": "go build -o bin/auth .",
     "install": "go install .",
     "lint": "gofmt -l . && go vet ./...",
-    "clean": "rm -rf bin"
+    "clean": "rm -rf bin",
+    "run:setup": "./scripts/run.sh"
   }
 }
