@@ -6,10 +6,10 @@
   "scripts": {
     "dev": "go run .",
     "test": "go test ./...",
-    "build": "go build -o bin/auth .",
+    "build": "go build -o /dev/null ./...",
     "install": "go install .",
     "lint": "gofmt -l . && go vet ./...",
-    "clean": "rm -rf bin",
+    "clean": "go clean",
     "run:setup": "./scripts/run.sh"
   }
 }
