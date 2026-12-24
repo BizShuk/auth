@@ -15,7 +15,7 @@ import (
 	sdkauth "github.com/bizshuk/auth/model"
 	"github.com/bizshuk/auth/svc"
 	utils "github.com/bizshuk/auth/utils"
-	"github.com/bizshuk/gosdk/file"
+	"github.com/bizshuk/gosdk/v2/file"
 	"github.com/spf13/cobra"
 )
 

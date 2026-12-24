@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"strings"
 
-	gosdkconfig "github.com/bizshuk/gosdk/cmd/config"
+	gosdkconfig "github.com/bizshuk/gosdk/v2/cmd/config"
 	"github.com/spf13/viper"
 )
 
