@@ -123,6 +123,13 @@ func TestResolverSelectionOrder(t *testing.T) {
 			wantAPIKey: "llmbox-key",
 		},
 		{
+			name:       "google environment fallback",
+			store:      newResolverStoreStub(t),
+			env:        map[string]string{"GEMINI_API_KEY": "google-key"},
+			provider:   "google",
+			wantAPIKey: "google-key",
+		},
+		{
 			name:     "no credential anywhere",
 			store:    newResolverStoreStub(t),
 			provider: "openai",

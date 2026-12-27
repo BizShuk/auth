@@ -71,6 +71,7 @@ func DefaultEnvironmentNames() map[string]string {
 		"anthropic": "ANTHROPIC_API_KEY",
 		"openai":    "OPENAI_API_KEY",
 		"xai":       "XAI_API_KEY",
+		"google":    "GEMINI_API_KEY",
 		"minimax":   "MINIMAX_API_KEY",
 		"ollama":    "OLLAMA_API_KEY",
 		"llmbox":    "LLMBOX_API_KEY",
